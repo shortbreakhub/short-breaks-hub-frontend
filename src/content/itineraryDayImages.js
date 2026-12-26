@@ -97,6 +97,23 @@ const images = {
                 fr: "Échoppes de petit-déjeuner servant des raviolis le matin, le long d’une rue de Shanghai bordée de platanes"}},
         },
     },
+    "4-days-ho-chi-minh-city-where-the-city-never-settles": {
+        folder: "itineraries/vietnam/ho-chi-minh-city",
+        days: {
+            1: {name: "day-1-saigon-central-post-office", alt: {
+                en: "Visitors beneath the clock on the yellow façade of Saigon Central Post Office",
+                fr: "Visiteurs sous l’horloge de la façade jaune de la poste centrale de Saïgon"}},
+            2: {name: "day-2-war-remnants-museum", alt: {
+                en: "Visitors beside a military aircraft outside the War Remnants Museum in Ho Chi Minh City",
+                fr: "Visiteurs près d’un avion militaire devant le musée des Vestiges de la guerre à Hô Chi Minh-Ville"}},
+            3: {name: "day-3-cu-chi-tunnels", width: 1671, alt: {
+                en: "Sign pointing towards the Củ Chi tunnels beside a thatched shelter among the trees",
+                fr: "Panneau indiquant les tunnels de Củ Chi près d’un abri au toit de chaume parmi les arbres"}},
+            4: {name: "day-4-ben-thanh-market", width: 1670, alt: {
+                en: "Shoppers and a coconut stall in front of the clock tower at Bến Thành Market",
+                fr: "Passants et étal de noix de coco devant la tour de l’horloge du marché Bến Thành"}},
+        },
+    },
     "4-days-papua-new-guinea-land-ancestry-and-presence": {
         folder: "itineraries/papua-new-guinea",
         days: {
@@ -134,7 +151,7 @@ export function getItineraryDayImages(slug) {
     return Object.fromEntries(Object.entries(images[slug]?.days || {}).map(([day, image]) => [day, {
         src: loadSubFolderImages(images[slug].folder, image.name),
         alt: image.alt,
-        width: images[slug].width || 1672,
+        width: image.width || images[slug].width || 1672,
         height: images[slug].height || 941,
     }]));
 }

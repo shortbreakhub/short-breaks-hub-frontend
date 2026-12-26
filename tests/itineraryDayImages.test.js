@@ -131,6 +131,8 @@ const mapped = [
         names: ['day-1-erasmus-bridge', 'day-2-rotterdam-harbour', 'day-3-rotterdam-neighbourhood-streets']},
     {label: 'Shanghai', slug: '4-days-shanghai-where-the-future-never-waits', folder: 'china/shanghai',
         names: ['day-1-bund-river-light', 'day-2-french-concession-streets', 'day-3-lujiazui-skyscrapers', 'day-4-shanghai-morning-street-life']},
+    {label: 'Ho Chi Minh City', slug: '4-days-ho-chi-minh-city-where-the-city-never-settles', folder: 'vietnam/ho-chi-minh-city',
+        names: ['day-1-saigon-central-post-office', 'day-2-war-remnants-museum', 'day-3-cu-chi-tunnels', 'day-4-ben-thanh-market']},
     {label: 'Papua New Guinea', slug: '4-days-papua-new-guinea-land-ancestry-and-presence', folder: 'papua-new-guinea',
         names: ['day-1-port-moresby', 'day-2-papua-new-guinea-highlands', 'day-3-highlands-cultural-traditions', 'day-4-highlands-farewell-journey']},
 ];
