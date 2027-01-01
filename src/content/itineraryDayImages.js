@@ -183,6 +183,28 @@ const images = {
                 fr: "Bol de mohinga, une soupe de nouilles, et tasse de thé au lait dans un salon de thé de rue à Yangon"}},
         },
     },
+    "5-days-ghana-coast-memory-and-living-welcome": {
+        folder: "itineraries/ghana/ghana",
+        width: 1536,
+        height: 1024,
+        days: {
+            1: {name: "ghana-day-1-kwame-nkrumah-memorial-park", alt: {
+                en: "Bronze horn players among the fountains leading to the Kwame Nkrumah Memorial Park monument in Accra",
+                fr: "Joueurs de cor en bronze parmi les fontaines menant au monument du parc mémorial Kwame Nkrumah à Accra"}},
+            2: {name: "ghana-day-2-cape-coast-castle", alt: {
+                en: "Historic cannons along the whitewashed ramparts of Cape Coast Castle, overlooking the Atlantic Ocean",
+                fr: "Canons historiques le long des remparts blanchis à la chaux du fort de Cape Coast, face à l’océan Atlantique"}},
+            3: {name: "ghana-day-3-kente-weaving", alt: {
+                en: "Ghanaian artisan weaving colourful kente cloth on a traditional wooden loom",
+                fr: "Artisan ghanéen tissant une étoffe kente colorée sur un métier à tisser traditionnel en bois"}},
+            4: {name: "ghana-day-4-accra-live-music", alt: {
+                en: "Singer and saxophonist performing live highlife music at an open-air venue in Accra",
+                fr: "Chanteuse et saxophoniste interprétant du highlife en concert sur une scène en plein air à Accra"}},
+            5: {name: "ghana-day-5-accra-coast", alt: {
+                en: "Colourful wooden fishing canoe flying the Ghanaian flag on a palm-lined Atlantic beach near Accra",
+                fr: "Pirogue de pêche en bois colorée arborant le drapeau ghanéen sur une plage de l’Atlantique bordée de palmiers, près d’Accra"}},
+        },
+    },
     "3-days-tainan-where-time-stays-to-eat-and-remember": {
         folder: "itineraries/taiwan/tainan",
         days: {

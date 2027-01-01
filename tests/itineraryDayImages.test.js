@@ -139,6 +139,8 @@ const mapped = [
         names: ['chicago-day-1-riverwalk', 'chicago-day-2-lake-michigan', 'chicago-day-3-elevated-train']},
     {label: 'Yangon', slug: '4-days-yangon-where-gold-catches-the-light', folder: 'myanmar/yangon',
         names: ['yangon-day-1-shwedagon-pagoda', 'yangon-day-2-pansodan-street', 'yangon-day-3-kandawgyi-lake', 'yangon-day-4-traditional-tea-shop']},
+    {label: 'Ghana', slug: '5-days-ghana-coast-memory-and-living-welcome', folder: 'ghana/ghana',
+        names: ['ghana-day-1-kwame-nkrumah-memorial-park', 'ghana-day-2-cape-coast-castle', 'ghana-day-3-kente-weaving', 'ghana-day-4-accra-live-music', 'ghana-day-5-accra-coast']},
     {label: 'Papua New Guinea', slug: '4-days-papua-new-guinea-land-ancestry-and-presence', folder: 'papua-new-guinea',
         names: ['day-1-port-moresby', 'day-2-papua-new-guinea-highlands', 'day-3-highlands-cultural-traditions', 'day-4-highlands-farewell-journey']},
 ];
