@@ -133,6 +133,10 @@ const mapped = [
         names: ['day-1-bund-river-light', 'day-2-french-concession-streets', 'day-3-lujiazui-skyscrapers', 'day-4-shanghai-morning-street-life']},
     {label: 'Ho Chi Minh City', slug: '4-days-ho-chi-minh-city-where-the-city-never-settles', folder: 'vietnam/ho-chi-minh-city',
         names: ['day-1-saigon-central-post-office', 'day-2-war-remnants-museum', 'day-3-cu-chi-tunnels', 'day-4-ben-thanh-market']},
+    {label: 'Mérida', slug: '4-days-merida-stone-shade-and-maya-continuity', folder: 'mexico/merida',
+        names: ['merida-day-1-plaza-grande', 'merida-day-2-lucas-de-galvez-market', 'merida-day-3-uxmal-pyramid-of-the-magician', 'merida-day-4-yucatan-cenote']},
+    {label: 'Chicago', slug: '3-days-chicago-lines-water-and-calm-strength', folder: 'united-states/chicago',
+        names: ['chicago-day-1-riverwalk', 'chicago-day-2-lake-michigan', 'chicago-day-3-elevated-train']},
     {label: 'Papua New Guinea', slug: '4-days-papua-new-guinea-land-ancestry-and-presence', folder: 'papua-new-guinea',
         names: ['day-1-port-moresby', 'day-2-papua-new-guinea-highlands', 'day-3-highlands-cultural-traditions', 'day-4-highlands-farewell-journey']},
 ];

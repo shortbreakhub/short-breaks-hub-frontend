@@ -131,6 +131,39 @@ const images = {
                 fr: "Un 4x4 sur une piste de montagne surplombant des vallées des Hautes-Terres noyées de nuages au coucher du soleil"}},
         },
     },
+    "4-days-merida-stone-shade-and-maya-continuity": {
+        folder: "itineraries/mexico/merida",
+        days: {
+            1: {name: "merida-day-1-plaza-grande", width: 1673, height: 940, alt: {
+                en: "Plaza Grande at dusk, with Mérida Cathedral rising behind the trees and a yellow arcade",
+                fr: "La Plaza Grande au crépuscule, avec la cathédrale de Mérida derrière les arbres et une arcade jaune"}},
+            2: {name: "merida-day-2-lucas-de-galvez-market", alt: {
+                en: "Shopper buying fruit at a local produce stall in Mercado Lucas de Gálvez",
+                fr: "Cliente achetant des fruits à un étal de produits locaux du marché Lucas de Gálvez"}},
+            3: {name: "merida-day-3-uxmal-pyramid-of-the-magician", width: 1536, height: 1024, alt: {
+                en: "Visitors below the steep stone stairway of the Pyramid of the Magician at Uxmal",
+                fr: "Visiteurs au pied de l’escalier de pierre abrupt de la pyramide du Magicien à Uxmal"}},
+            4: {name: "merida-day-4-yucatan-cenote", width: 1536, height: 1024, alt: {
+                en: "Tree roots hanging through the open skylight of a limestone cenote above clear blue water",
+                fr: "Racines d’arbres pendant par l’ouverture d’un cénote calcaire au-dessus d’une eau bleue et limpide"}},
+        },
+    },
+    "3-days-chicago-lines-water-and-calm-strength": {
+        folder: "itineraries/united-states/chicago",
+        width: 1536,
+        height: 1024,
+        days: {
+            1: {name: "chicago-day-1-riverwalk", alt: {
+                en: "Marina City’s twin towers overlooking the Chicago River",
+                fr: "Les tours jumelles de Marina City dominant la rivière Chicago"}},
+            2: {name: "chicago-day-2-lake-michigan", alt: {
+                en: "Chicago’s skyline seen across Lake Michigan from the shoreline near North Avenue Beach",
+                fr: "Les gratte-ciel de Chicago vus depuis la rive du lac Michigan, près de North Avenue Beach"}},
+            3: {name: "chicago-day-3-elevated-train", alt: {
+                en: "Silver Chicago ‘L’ train passing historic brick buildings in a residential neighbourhood",
+                fr: "Rame argentée du métro aérien de Chicago longeant des immeubles historiques en brique dans un quartier résidentiel"}},
+        },
+    },
     "3-days-tainan-where-time-stays-to-eat-and-remember": {
         folder: "itineraries/taiwan/tainan",
         days: {
@@ -152,6 +185,6 @@ export function getItineraryDayImages(slug) {
         src: loadSubFolderImages(images[slug].folder, image.name),
         alt: image.alt,
         width: image.width || images[slug].width || 1672,
-        height: images[slug].height || 941,
+        height: image.height || images[slug].height || 941,
     }]));
 }
