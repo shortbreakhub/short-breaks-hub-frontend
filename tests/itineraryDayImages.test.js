@@ -137,6 +137,8 @@ const mapped = [
         names: ['merida-day-1-plaza-grande', 'merida-day-2-lucas-de-galvez-market', 'merida-day-3-uxmal-pyramid-of-the-magician', 'merida-day-4-yucatan-cenote']},
     {label: 'Chicago', slug: '3-days-chicago-lines-water-and-calm-strength', folder: 'united-states/chicago',
         names: ['chicago-day-1-riverwalk', 'chicago-day-2-lake-michigan', 'chicago-day-3-elevated-train']},
+    {label: 'Yangon', slug: '4-days-yangon-where-gold-catches-the-light', folder: 'myanmar/yangon',
+        names: ['yangon-day-1-shwedagon-pagoda', 'yangon-day-2-pansodan-street', 'yangon-day-3-kandawgyi-lake', 'yangon-day-4-traditional-tea-shop']},
     {label: 'Papua New Guinea', slug: '4-days-papua-new-guinea-land-ancestry-and-presence', folder: 'papua-new-guinea',
         names: ['day-1-port-moresby', 'day-2-papua-new-guinea-highlands', 'day-3-highlands-cultural-traditions', 'day-4-highlands-farewell-journey']},
 ];

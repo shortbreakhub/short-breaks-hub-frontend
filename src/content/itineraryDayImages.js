@@ -164,6 +164,25 @@ const images = {
                 fr: "Rame argentée du métro aérien de Chicago longeant des immeubles historiques en brique dans un quartier résidentiel"}},
         },
     },
+    "4-days-yangon-where-gold-catches-the-light": {
+        folder: "itineraries/myanmar/yangon",
+        width: 1536,
+        height: 1024,
+        days: {
+            1: {name: "yangon-day-1-shwedagon-pagoda", alt: {
+                en: "Worshippers kneeling on the marble terrace of Shwedagon Pagoda, its golden stupa lit up at dusk",
+                fr: "Fidèles agenouillés sur la terrasse de marbre de la pagode Shwedagon, au stupa doré illuminé au crépuscule"}},
+            2: {name: "yangon-day-2-pansodan-street", alt: {
+                en: "Man reading beside a street bookstall opposite a pink colonial-era building on Pansodan Street",
+                fr: "Homme lisant près d’un étal de livres, face à un bâtiment rose d’époque coloniale dans Pansodan Street"}},
+            3: {name: "yangon-day-3-kandawgyi-lake", alt: {
+                en: "Karaweik Palace, shaped like a golden royal barge, reflected in Kandawgyi Lake in the morning light",
+                fr: "Le palais Karaweik, en forme de barge royale dorée, se reflétant dans le lac Kandawgyi à la lumière du matin"}},
+            4: {name: "yangon-day-4-traditional-tea-shop", alt: {
+                en: "Bowl of mohinga noodle soup and a cup of milk tea at a streetside tea shop in Yangon",
+                fr: "Bol de mohinga, une soupe de nouilles, et tasse de thé au lait dans un salon de thé de rue à Yangon"}},
+        },
+    },
     "3-days-tainan-where-time-stays-to-eat-and-remember": {
         folder: "itineraries/taiwan/tainan",
         days: {
